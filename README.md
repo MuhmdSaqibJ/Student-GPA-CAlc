@@ -32,6 +32,12 @@ Get exactly how many marks you need to achieve your goal.
 | Below 50% | F | 0.00 |
 SOME GRADES N GP is not included in it as it is the first version but i will fix n upgrade it time to time.
 
+# Roadmap - Version 2 (Coming Soon)
+CGPA Calculator (Combine previous + current semester)
+"What do I need in Final?" Calculator
+Improved Grade Scale with A-, B+, C+
+Save results to file
+
 ##  How to Run
 
 ```bash
@@ -40,3 +46,4 @@ gcc gpa_calculator.c -o gpa_calculator
 
 # Run
 ./gpa_calculator
+
